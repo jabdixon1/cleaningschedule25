@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//House Cleaning Schedule//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:7d37f9c2-b6ce-4150-a509-bdbe22b495e8@cleaning-schedule
+DTSTAMP:Fri, 01 Aug 2025 14:23:26 -0000
+DTSTART;TZID=America/New_York:20250907T120000
+DTEND;TZID=America/New_York:20250907T140000
+SUMMARY:Monthly Deep Clean
+DESCRIPTION:Fridge, oven, cabinets, under furniture, bath mats, baseboards, fans.
+LOCATION:
+RRULE:FREQ=MONTHLY;BYDAY=1SU
+END:VEVENT
+END:VCALENDAR
